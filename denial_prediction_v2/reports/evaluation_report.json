@@ -1,0 +1,9 @@
+{
+  "model": "Denial Prediction v2",
+  "roc_auc": 0.6606,
+  "gini": 0.3211,
+  "ks_stat": 0.249,
+  "avg_precision": 0.1983,
+  "top_decile_lift": 2.09,
+  "reason_model_accuracy": 0.2862
+}

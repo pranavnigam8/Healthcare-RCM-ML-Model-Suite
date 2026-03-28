@@ -1,0 +1,12 @@
+{
+  "date": "20260328",
+  "model": "P2P_v2",
+  "n_accounts": 5000,
+  "avg_score": 0.2207,
+  "psi": 0.0069,
+  "psi_status": "OK",
+  "tier_distribution": {
+    "LOW": 4217,
+    "MEDIUM": 783
+  }
+}

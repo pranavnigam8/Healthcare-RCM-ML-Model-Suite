@@ -1,0 +1,20 @@
+{
+  "date": "20260328",
+  "model": "DP_v2",
+  "n_claims": 5000,
+  "avg_denial_prob": 0.119,
+  "psi": 0.004,
+  "psi_status": "OK",
+  "tier_distribution": {
+    "LOW": 2639,
+    "MEDIUM": 2341,
+    "HIGH": 20
+  },
+  "top_reasons": {
+    "": 2639,
+    "Coding Error": 1513,
+    "Missing Information": 551,
+    "Timely Filing": 134,
+    "Authorization Required": 59
+  }
+}
