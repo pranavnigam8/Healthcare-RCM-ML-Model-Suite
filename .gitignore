@@ -53,3 +53,7 @@ celonis_token.txt
 
 # ── Streamlit cache ───────────────────────────────────────────────
 .streamlit/cache/
+
+# v2 models — local only
+propensity_to_pay_v2/
+denial_prediction_v2/

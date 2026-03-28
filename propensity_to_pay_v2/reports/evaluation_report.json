@@ -1,8 +1,0 @@
-{
-  "model": "P2P v2",
-  "roc_auc": 0.6873,
-  "gini": 0.3746,
-  "ks_stat": 0.2708,
-  "avg_precision": 0.362,
-  "top_decile_lift": 2.04
-}
