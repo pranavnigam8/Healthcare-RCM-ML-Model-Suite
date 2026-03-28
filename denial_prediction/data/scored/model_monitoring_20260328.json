@@ -1,0 +1,29 @@
+{
+  "score_date": "2026-03-28",
+  "model_version": "denial_v1.0",
+  "n_claims_scored": 1000,
+  "mean_denial_probability": 0.1164,
+  "pct_high_tier": 0.114,
+  "pct_medium_tier": 0.073,
+  "pct_low_tier": 0.207,
+  "pct_clear_tier": 0.606,
+  "psi_overall": 0.008779,
+  "top_predicted_reasons": {
+    "Authorization": 0.376,
+    "Eligibility": 0.264,
+    "Medical Necessity": 0.122,
+    "Timely Filing": 0.096,
+    "Coding Error": 0.084,
+    "Duplicate": 0.056,
+    "Missing Information": 0.003
+  },
+  "score_distribution_percentiles": {
+    "p10": 0.0104,
+    "p25": 0.0213,
+    "p50": 0.0382,
+    "p75": 0.1126,
+    "p90": 0.3547
+  },
+  "urgent_claims": 174,
+  "drift_alerts": []
+}

@@ -1,0 +1,37 @@
+{
+  "model_version": "hgbt_v1.0",
+  "n_test_accounts": 7920,
+  "base_rate": 0.1476010101010101,
+  "roc_auc": 0.8091629551697123,
+  "pr_auc": 0.4114619865555006,
+  "gini": 0.6183259103394245,
+  "ks_statistic": 0.4734032369060047,
+  "ks_threshold": 0.15,
+  "brier_score": 0.1038543999074674,
+  "decile_1_lift": 0.0,
+  "decile_2_lift": 4.023838668361777,
+  "decile_3_lift": 2.4611581219858105,
+  "collections_roi": {
+    "top_decile_collection_rate": 0.5012626262626263,
+    "random_collection_rate": 0.1476010101010101,
+    "roi_per_account_model": 556.5151515151515,
+    "roi_per_account_random": 132.12121212121212,
+    "dollar_lift_top_decile": 336120.0,
+    "n_accounts_worked": 792
+  },
+  "health_flags": [
+    "PASS: All metrics within acceptable thresholds"
+  ],
+  "top_features_by_shap": [
+    "insurance_type_primary",
+    "employment_status",
+    "balance_x_bad_debt",
+    "age",
+    "days_since_first_statement",
+    "pct_balances_paid_historical",
+    "department",
+    "employed_x_portal",
+    "statement_sent_count",
+    "marital_status_Married"
+  ]
+}

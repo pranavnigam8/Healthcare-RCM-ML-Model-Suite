@@ -1,0 +1,40 @@
+{
+  "model_version": "denial_v1.0",
+  "n_test_claims": 10000,
+  "base_denial_rate": 0.1201,
+  "roc_auc": 0.8721,
+  "pr_auc": 0.5867,
+  "gini": 0.7442,
+  "ks_statistic": 0.6032,
+  "brier_score": 0.0712,
+  "top_decile_denial_rate": 0.5962,
+  "top_decile_lift": 4.964,
+  "denial_reason_dist": {
+    "Authorization": 0.339,
+    "Eligibility": 0.265,
+    "Timely Filing": 0.112,
+    "Medical Necessity": 0.092,
+    "Duplicate": 0.088,
+    "Coding Error": 0.082,
+    "Missing Information": 0.014,
+    "Not Covered": 0.007
+  },
+  "estimated_rework_savings_top_decile": 11750,
+  "top_features_by_shap": [
+    "auth_gap",
+    "coverage_active",
+    "days_since_service",
+    "auth_required",
+    "cpt_payer_denial_rate",
+    "days_coverage_remaining",
+    "eligibility_verified",
+    "cpt_category_te",
+    "provider_payer_denial_rate",
+    "duplicate_claim_flag"
+  ],
+  "health_flags": [
+    "PASS: ROC-AUC 0.872 \u2265 target 0.82",
+    "PASS: KS 0.603 \u2265 minimum 0.4",
+    "PASS: Brier 0.0712 \u2264 max 0.18"
+  ]
+}

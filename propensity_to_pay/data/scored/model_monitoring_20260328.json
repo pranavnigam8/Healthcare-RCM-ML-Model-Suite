@@ -1,0 +1,20 @@
+{
+  "score_date": "2026-03-28",
+  "model_version": "hgbt_v1.0",
+  "n_accounts_scored": 1000,
+  "mean_propensity_score": 0.15548752120551312,
+  "pct_high_tier": 0.1,
+  "pct_medium_tier": 0.164,
+  "pct_low_tier": 0.206,
+  "pct_dnc_tier": 0.53,
+  "psi_overall": 0.006437652079179891,
+  "feature_drift_alerts": [],
+  "expected_collections_dollars": 310677.78,
+  "score_distribution_percentiles": {
+    "p10": 0.01485148514851485,
+    "p25": 0.05220883534136546,
+    "p50": 0.08520179372197309,
+    "p75": 0.25,
+    "p90": 0.3954183266932286
+  }
+}
